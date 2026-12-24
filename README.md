@@ -1,10 +1,10 @@
 # demo-
 demo
 # Main thing about this project is to understand basic stuff and operations on git and github 
-## commands use in github 
-## **these are the basic things in github**
-### * these things explain us in a better way *
-### 	`#include<iostream>
+## commands use in github
+## **these are the basic things in github** ##
+### * these things explain us in a better way * ###
+ ###	`#include<iostream>
 using namespace std;
 int main()
 {
@@ -20,5 +20,5 @@ int main()
     }
     cout<<"The minimum element is : "<<min;
     return 0;
-}`
+}`###
 [Aps]https://www.apple.com
