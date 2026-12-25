@@ -2,8 +2,8 @@
 demo
 # Main thing about this project is to understand basic stuff and operations on git and github 
 ## commands use in github
-## **these are the basic things in github** ##
-### * these things explain us in a better way * ###
+## **these are the basic things in github** 
+### * these things explain us in a better way * 
  ###	```#include<iostream>
 using namespace std;
 int main()
