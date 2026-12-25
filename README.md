@@ -4,7 +4,8 @@ demo
 ## commands use in github
 ## **these are the basic things in github** 
 ### * these things explain us in a better way * 
- ###	```#include<iostream>
+ 	``` cpp
+ #include<iostream>
 using namespace std;
 int main()
 {
@@ -20,5 +21,5 @@ int main()
     }
     cout<<"The minimum element is : "<<min;
     return 0;
-}```###
+}```
 [Apple]https://www.apple.com
